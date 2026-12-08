@@ -13,7 +13,7 @@ Welcome to **Motion Graphics Studio**. This document is the primary developer an
 
 Key architectural pillars:
 - **Reusable Multi-Production Engine**: Not a single-video codebase. Each video or documentary series is maintained as a distinct production within `src/productions/`, sharing vector components, motion algorithms, neural voices, and rendering infrastructure.
-- **Pure Code-Driven Animation**: Remotion (`v4.0.545`), React 19, and TypeScript driving deterministic frame-based SVG vector animations and spring physics.
+- **Pure Code-Driven Animation**: Remotion (`v4.0.549`), React 19, and TypeScript driving deterministic frame-based SVG vector animations and spring physics.
 - **On-Device Neural Voice Synthesis**: Kokoro-82M neural TTS accelerated by NVIDIA CUDA (PyTorch 2.6+) on Windows 11 and Apple Silicon MLX on macOS.
 - **Hardware-Accelerated Encoding**: Leveraging NVIDIA RTX 4070 (8 GB VRAM) for NVENC video encoding and parallel headless Chrome rendering.
 - **Broadcast-Grade Audio & Automated QA**: FFmpeg/ffprobe loudness normalization (-14 to -16 LUFS), zero-black-frame verification, and automated contact sheet generation.

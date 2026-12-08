@@ -16,7 +16,7 @@ While currently specialized for high-retention 2D vector animations and educatio
 
 ## Core Production Technologies
 
-- **Video Engine**: **Remotion** (`v4.0.542`) with Chrome Headless Shell.
+- **Video Engine**: **Remotion** (`v4.0.549`) with Chrome Headless Shell.
 - **Frontend & Logic**: **React 19** and **TypeScript** (strictly typed coordinates, timings, and easing curves).
 - **Visuals**: Procedural SVG graphics, radial glows, space-time relativistic grids, and spring dynamics (`remotion/spring`).
 - **Neural Voiceover**: On-device **Kokoro-82M** neural TTS accelerated via PyTorch CUDA on Windows 11 and MLX on macOS.
