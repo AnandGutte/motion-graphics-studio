@@ -1,6 +1,6 @@
 # Motion Graphics Studio — AI-Assisted Animation & Video Production
 
-A modular, reusable studio framework for producing programmatic 2D motion graphics, animated explainers, educational documentaries, and YouTube Shorts powered by **Remotion**, **React 18**, **TypeScript**, **Kokoro Neural TTS**, and **FFmpeg**.
+A modular, reusable studio framework for producing programmatic 2D motion graphics, animated explainers, educational documentaries, and YouTube Shorts powered by **Remotion**, **React 19**, **TypeScript**, **Kokoro Neural TTS**, and **FFmpeg**.
 
 Designed for seamless portability between **Windows 11 (NVIDIA GeForce RTX 4070 with CUDA)** and **macOS (Apple Silicon with MLX Metal)**.
 
@@ -17,7 +17,7 @@ While currently specialized for high-retention 2D vector animations and educatio
 ## Core Production Technologies
 
 - **Video Engine**: **Remotion** (`v4.0.542`) with Chrome Headless Shell.
-- **Frontend & Logic**: **React 18** and **TypeScript** (strictly typed coordinates, timings, and easing curves).
+- **Frontend & Logic**: **React 19** and **TypeScript** (strictly typed coordinates, timings, and easing curves).
 - **Visuals**: Procedural SVG graphics, radial glows, space-time relativistic grids, and spring dynamics (`remotion/spring`).
 - **Neural Voiceover**: On-device **Kokoro-82M** neural TTS accelerated via PyTorch CUDA on Windows 11 and MLX on macOS.
 - **Hardware Acceleration**: Local NVIDIA GeForce RTX 4070 (8 GB GDDR6 VRAM) for parallel rendering and neural inference.
