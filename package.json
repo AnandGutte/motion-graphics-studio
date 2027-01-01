@@ -16,6 +16,6 @@
   "devDependencies": {
     "@remotion/cli": "^4.0.549",
     "@types/react": "^19.3.3",
-    "typescript": "^5.3.3"
+    "typescript": "^7.1.2"
   }
 }
